@@ -1,0 +1,12 @@
+# Execution logs and local Copilot memories
+*.jsonl
+*.log
+.github/copilot-memories*
+.copilot/
+
+# Local secrets and authentication certificates
+.env
+.env.*
+*.pem
+*.pfx
+*.p12

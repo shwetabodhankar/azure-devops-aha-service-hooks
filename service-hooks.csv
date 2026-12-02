@@ -1,0 +1,5 @@
+ProjectName,WorkItemType,EventType,AhaUrl,LinkChanges,Enabled,AhaUrlEnvironmentVariable,SubscriptionId
+agileproject,Any,Created,,False,True,AHA_WEBHOOK_URL,
+agileproject,Any,Updated,,False,True,AHA_WEBHOOK_URL,
+contosoproject,Any,Created,,False,True,AHA_WEBHOOK_URL,
+contosoproject,Any,Updated,,False,True,AHA_WEBHOOK_URL,
